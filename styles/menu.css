@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+}
+
+header {
+  background: linear-gradient(to left, #0805d8, #007ffd);
+
+  color: white;
+  padding: 1rem;
+  position: fixed;
+  width: 100%;
+  z-index: 2;
+}
+
+/* Hamburger toggle (kryfo checkbox) */
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  position: absolute;
+  right: 1rem;
+  top: 1rem;
+}
+
+/* Navigation */
+nav {
+  background-color: #444;
+  color: white;
+  width: 220px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 130px;
+  bottom: 0px;
+  left: 0;
+  overflow-y: auto;
+  transition: transform 0.3s ease;
+  transform: translateX(0);
+  z-index: 1;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0.75rem 1rem;
+}
+
+nav a:hover {
+  color: #f10404;
+}
+
+.humber {
+  width: 35px;
+  height: 5px;
+  background-color: black;
+  margin: 6px 0;
+}
+
+/* Othones kinwtwn siskeuwn */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    color: white;
+  }
+
+  nav {
+    /* transform: translateX(-100%); */
+    top: 130px;
+    bottom: 0px;
+    display: none;
+    width: 220px;
+  }
+
+  /* Deixnei to menu otan kanei klik sto X */
+  #menu-toggle:checked ~ nav {
+    /* transform: translateX(0); */
+    display: inline;
+  }
+
+  main,
+  footer {
+    margin-left: 0;
+  }
+}

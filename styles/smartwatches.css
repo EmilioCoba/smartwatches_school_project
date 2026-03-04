@@ -1,0 +1,233 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto";
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  background-color: #f0f0f0;
+
+  display: flex;
+  flex-direction: column;
+  background-color: #f0f0f0;
+}
+main {
+  flex: 1;
+  display: flex;
+}
+
+.project__container {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+}
+
+.container__sidemenu {
+  border: none;
+  width: 320px;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px;
+  padding-bottom: 80px;
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0 0 10px #007ffd;
+
+  position: sticky;
+  top: 140px;
+  align-self: flex-start;
+}
+.container__card {
+  display: flex;
+  flex-direction: column;
+}
+.container__card-heading {
+  display: flex;
+  flex-direction: column;
+  border: none;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px;
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0 0 10px #007ffd;
+  margin-top: 150px;
+  margin-bottom: 0px;
+}
+.container__card-heading_headline {
+  padding-bottom: 10px;
+}
+.spec {
+  font-weight: 600;
+}
+
+.container__card-items {
+  background-color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 0 10px #007ffd;
+}
+ul > li {
+  list-style-type: none;
+  padding-top: 10px;
+}
+.products_menu_title {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.container__product-image {
+  display: flex;
+  flex: 1;
+  margin-right: 0.5rem;
+}
+
+.container__product-info {
+  display: flex;
+  border: none;
+  flex-direction: column;
+  flex: 1;
+  margin: 0 0.5rem;
+}
+
+.container__product-price {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  border: none;
+  margin-left: 0.5rem;
+}
+.container__product-price_icons {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.container__product-info_specs-spec1 {
+  padding-bottom: 5px;
+  padding-top: 5px;
+}
+
+.container__product-price_number-button {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 0px;
+  margin: 20px 0px 20px 20px;
+}
+
+.button__cart {
+  height: 48px;
+  width: 56px;
+  background-color: rgb(250, 197, 28);
+  border: none;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin: 0px 20px 20px 20px;
+}
+.button__cart:hover {
+  cursor: pointer;
+}
+
+.button__cart img {
+  height: 24px;
+  width: 24px;
+}
+
+footer {
+  padding: 20px;
+  background: #007ffd;
+  color: white;
+}
+.project__footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Hide close button on large screens */
+.close-menu {
+  display: none;
+}
+
+@media screen and (max-width: 1000px) {
+  .container__sidemenu {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    border-radius: 0;
+    z-index: 999;
+    overflow-y: auto;
+    background: white;
+
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #menu-toggle:checked ~ main .container__sidemenu {
+    transform: translateX(0);
+  }
+  .close-menu {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 32px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1000;
+    line-height: 1;
+    display: block;
+  }
+
+  .close-menu:hover {
+    opacity: 0.7;
+  }
+}
+
+@media screen and (max-width: 850px) {
+  .project__container {
+    flex-direction: column;
+  }
+  .container__card-items {
+    flex-direction: column;
+  }
+  .container__product-info_specs {
+    display: none;
+    padding-left: 5px;
+  }
+
+  .container__product-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0rem;
+  }
+
+  .container__product-info {
+    margin: 0;
+  }
+
+  .container__product-price {
+    margin: 0;
+  }
+}
